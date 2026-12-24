@@ -1,0 +1,25 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Noto Sans Bengali",sans-serif;background:#f2f5ec;color:#22301d}
+header{display:flex;justify-content:space-between;gap:1rem;align-items:flex-start;padding:1.2rem;background:linear-gradient(135deg,#2f4a2c,#5c7a4e);color:#fff}
+header h1{margin:0;font-size:1.6rem}header p{margin:.4rem 0 0;max-width:46rem;opacity:.92}
+#langBtn{flex:none;padding:.55rem 1rem;border:2px solid #fff;border-radius:999px;background:transparent;color:#fff;font-weight:700;cursor:pointer}
+nav{display:flex;flex-wrap:wrap;gap:.4rem;padding:.7rem 1.2rem;background:#e3ead9;position:sticky;top:0}
+nav button{padding:.5rem .9rem;border:1px solid #a9bf96;border-radius:999px;background:#fff;cursor:pointer;font-weight:600}
+nav button.on{background:#2f4a2c;color:#fff}
+main{padding:1.2rem;max-width:72rem;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:1rem}
+.card{background:#fff;border:1px solid #ccd9bc;border-radius:1rem;padding:1rem;margin-bottom:1rem;box-shadow:0 1px 4px rgba(47,74,44,.08)}
+.card h3{margin-top:0;color:#3c5c33}.src{font-size:.82rem;color:#55684c}.err{color:#b3261e;font-weight:600}
+.warn{color:#8a5a00;font-weight:600}
+.bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1rem;align-items:center}
+input,select{padding:.55rem;border:1px solid #a9bf96;border-radius:.5rem;font:inherit;background:#fff;max-width:100%}
+label{display:block;margin:.6rem 0}label input,label select{display:block;margin-top:.25rem;width:100%;max-width:26rem}
+button{font:inherit;cursor:pointer}.card>button,#qBtn,#qAgain{padding:.55rem 1.1rem;border:0;border-radius:999px;background:#5c7a4e;color:#fff;font-weight:700;margin-top:.4rem}
+.fav{float:right;border:1px solid #a9bf96;background:#fff;border-radius:999px;padding:.25rem .7rem;font-weight:700;color:#3c5c33}
+.fav.on{background:#f7c948;border-color:#d9a400;color:#4a3500}
+.out{margin-top:.7rem}.empty{color:#55684c}.row{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+fieldset{border:1px solid #ccd9bc;border-radius:.7rem;margin:.8rem 0}.opt{display:block;margin:.35rem 0}
+.why.good{color:#1e7d32}.why.bad{color:#b3261e}
+.file input{display:inline-block;width:auto}
+table{border-collapse:collapse;width:100%;max-width:34rem}td,th{border-bottom:1px solid #e3ead9;padding:.4rem .6rem;text-align:left}
+footer{padding:1rem 1.2rem;color:#55684c;font-size:.85rem}
+@media(max-width:480px){header{flex-direction:column}main{padding:.8rem}}
